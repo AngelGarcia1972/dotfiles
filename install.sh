@@ -2,11 +2,11 @@
 # dotfiles de David — terminal estilo WALLHACK (+ VS Code opcional)
 #
 # Mac nueva (sin git):
-#   curl -fsSL https://raw.githubusercontent.com/Scaber43/dotfiles/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/AngelGarcia1972/dotfiles/main/install.sh | bash
 # Con VS Code:
-#   curl -fsSL https://raw.githubusercontent.com/Scaber43/dotfiles/main/install.sh | bash -s -- --vscode
+#   curl -fsSL https://raw.githubusercontent.com/AngelGarcia1972/dotfiles/main/install.sh | bash -s -- --vscode
 set -e
-REPO="Scaber43/dotfiles"
+REPO="AngelGarcia1972/dotfiles"
 VSCODE=0; NORESTART=0
 for a in "$@"; do
   case "$a" in --vscode) VSCODE=1 ;; --no-restart) NORESTART=1 ;; esac

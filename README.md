@@ -5,13 +5,13 @@ Mi terminal (y VS Code) con el estilo de [wallhack.com](https://wallhack.com): n
 ## Instalar en una Mac nueva
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Scaber43/dotfiles/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/AngelGarcia1972/dotfiles/main/install.sh | bash
 ```
 
 Con VS Code también:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Scaber43/dotfiles/main/install.sh | bash -s -- --vscode
+curl -fsSL https://raw.githubusercontent.com/AngelGarcia1972/dotfiles/main/install.sh | bash -s -- --vscode
 ```
 
 No necesita `git` ni Homebrew. Terminal se cierra y se abre sola con el estilo aplicado.
